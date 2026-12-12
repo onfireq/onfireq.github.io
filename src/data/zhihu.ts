@@ -1,7 +1,7 @@
 // 知乎数据（自动生成，请勿手动编辑）
-// 最后更新: 2026-12-11T14:58:49+00:00
+// 最后更新: 2026-12-12T07:41:09+00:00
 
-export const zhihuSnapshotUpdatedAt = "2026-12-11T14:58:49+00:00";
+export const zhihuSnapshotUpdatedAt = "2026-12-12T07:41:09+00:00";
 
 export interface ZhihuContent {
   type: 'answer' | 'article' | 'pin' | 'video' | 'question';
