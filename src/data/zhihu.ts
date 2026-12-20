@@ -1,7 +1,7 @@
 // 知乎数据（自动生成，请勿手动编辑）
-// 最后更新: 2026-12-20T01:53:42+00:00
+// 最后更新: 2026-12-20T08:03:25+00:00
 
-export const zhihuSnapshotUpdatedAt = "2026-12-20T01:53:42+00:00";
+export const zhihuSnapshotUpdatedAt = "2026-12-20T08:03:25+00:00";
 
 export interface ZhihuContent {
   type: 'answer' | 'article' | 'pin' | 'video' | 'question';
@@ -323,7 +323,7 @@ export const zhihuContents: ZhihuContent[] = [
     "title": "如何理解「时间常数（time constant）」这个概念？",
     "url": "https://www.zhihu.com/answer/3275974368",
     "summary": "其他答案好像并没有说出究竟是什么才让时间常数 [公式] 与众不同的。（能度量时间的数有很多，为什么偏偏要用 [公式] 呢？）我们可以先从一个光线性吸收的例子开始。 假设有一束单色平行光沿x方向通过均匀介质。（如图所示） [图片] 设光的强度在经过厚度为 [公式] 的一层介质时，强度由 [公式] 减为 [公式] 。实验表明，在相当广阔的光强范围内， [公式] 正比于 [公式] 和 [公式] ，有： [公式] 式…",
-    "likeCount": 7,
+    "likeCount": 9,
     "commentCount": 0,
     "favoriteCount": 12,
     "createdAt": 1699031198
@@ -456,7 +456,7 @@ export const zhihuStats: ZhihuStats = {
   "pinCount": 15,
   "videoCount": 0,
   "questionCount": 5,
-  "totalLikes": 98,
+  "totalLikes": 100,
   "totalComments": 9,
   "totalFavorites": 61,
   "totals": 42
